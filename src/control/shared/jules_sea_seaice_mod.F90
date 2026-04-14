@@ -116,7 +116,7 @@ INTEGER ::                                                                     &
   buddy_sea = 0,                                                               &
       ! Switch to use the wind speed from adjacent sea points for the sea
       ! part of coastal grid points
-  i_high_wind_drag = ip_hwdrag_null
+  i_high_wind_drag = ip_hwdrag_null,                                           &
       ! Option to impose a special treatment of drag at high wind speeds.
       ! Set to the null option by default.
   i_meltpond_alb_vn = 0
@@ -257,7 +257,7 @@ REAL(KIND=real_jlslsm) ::                                                      &
 !~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     hcap_sea = 0.0,                                                            &
         ! Value for open sea heat capacity if required to be non-zero
-    beta_evap = 1.0
+    beta_evap = 1.0,                                                           &
         ! availability of surface moisture - 0.0 = none, 1.0 = open sea
     snow_grain_size_min = 50.0,                                                &
     snow_grain_size_max = 200.0
